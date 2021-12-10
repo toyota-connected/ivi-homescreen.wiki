@@ -31,6 +31,6 @@ gen_snapshot is machine architecture dependent.  You cannot use any gen_snapshot
 
 _**References**_
 
-https://github.com/meta-flutter/meta-flutter/blob/honister/recipes-graphics/flutter-apps/flutter-gallery_git.bb
+https://github.com/meta-flutter/meta-flutter/blob/honister/classes/flutter-app.bbclass#L46
 
-https://github.com/meta-flutter/meta-flutter/blob/honister/recipes-graphics/flutter-engine/flutter-engine_git.bb#L216
+https://github.com/meta-flutter/meta-flutter/blob/honister/recipes-graphics/flutter-engine/flutter-engine.inc#L208
